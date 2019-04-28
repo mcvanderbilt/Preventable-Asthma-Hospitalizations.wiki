@@ -57,7 +57,7 @@ UC San Diego Health
 [LinkedIn](https://www.linkedin.com/in/svanderbilt/)
 
 ## References
-*See [Project Wiki](References)*
+*See [References](References)*
 
 <br/>
 <br/>
